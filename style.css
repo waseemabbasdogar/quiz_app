@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #8FABD4;
+    color: #ffffff;
+}
+
+.container {
+    background: #001F3D;
+    width: 90%;
+    max-width: 600px;
+    margin: 80px auto 0;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.container h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #8FABD4;
+    border-bottom: 1px solid grey;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.app {
+    padding: 20px 0;
+}
+
+.app h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #EEEEEE;
+    margin-bottom: 10px;
+}
+
+.btn {
+    background: #EEEEEE;
+    color: #222;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: left;
+    width: 100%;
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn:hover:not([disabled]) {
+    background: #273F4F;
+    color: #EEEEEE;
+}
+
+.btn:disabled {
+    cursor: no-drop;
+}
+
+#next-btn {
+    background: #4DA8DA;
+    color: #ffff;
+    font-size: 1.2rem;
+    border: 0;
+    border-radius: 5px;
+    font-weight: 500;
+    padding: 10px;
+    margin: 20px auto 0;
+    width: 160px;
+    cursor: pointer;
+    display: none;
+}
+
+.correct {
+    background: rgb(103, 196, 103);
+}
+
+.incorrect {
+    background: rgb(180, 103, 103);
+}
